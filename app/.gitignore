@@ -1,0 +1,31 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+cat > .gitignore << 'GITIGNORE_EOF'
+# Node ve Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Rust / Anchor (BU COK ONEMLI)
+target/
+test-ledger/
+.anchor/
+
+# Cevre degiskenleri (API Keyler)
+.env
+.env.local
+.env.production
+
+# Cuzdanlar ve Gizli Anahtarlar
+.keys/
+scripts/keys/
+*.json
+!package.json
+!tsconfig.json
+!target/idl/*.json
+
+# Sistem dosyalari
+.DS_Store
+*.log
+GITIGNORE_EOF

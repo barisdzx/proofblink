@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+proofblink = "8ZCjUgJTXJQQSDZaJhW95HL48y6pYWPtRALLumrtS2w6"
+
+[programs.devnet]
+proofblink = "8ZCjUgJTXJQQSDZaJhW95HL48y6pYWPtRALLumrtS2w6"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]
